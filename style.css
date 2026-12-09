@@ -1,0 +1,23 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: whitesmoke;
+  color: darkslategray;
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+  line-height: 1.6;
+}
+
+h1 {
+  color: darkblue;
+  border-bottom: 2px solid royalblue;
+  padding-bottom: 10px;
+}
+
+/* Styles for every paragraph (<p>) */
+p {
+  background-color: white;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
